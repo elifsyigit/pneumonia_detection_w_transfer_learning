@@ -1,0 +1,4 @@
+_pycache
+venv
+*.pyc
+chest_xray
